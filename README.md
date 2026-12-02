@@ -1,8 +1,9 @@
 # Factooooo — public preview
 
-This repository exists only to distribute **preview builds** of the Factooooo Windows application,
-so they can be downloaded without a GitHub account. The application source lives in a private
-repository and is not published here.
+This repository distributes **preview builds** of the Factooooo Windows application, so they can
+be downloaded without a GitHub account. The application source is public in
+[nk12Kumar/factooooo](https://github.com/nk12Kumar/factooooo) (source-available, all rights
+reserved).
 
 ## Download
 
